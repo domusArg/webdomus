@@ -2150,3 +2150,68 @@ main p a:not(.botonContacto):hover{
   color: #474747;
   text-decoration-color: #f09e57;
 }
+
+/*======================================================================
+  CELULAR: QUE NADA SE SALGA DE LA PANTALLA + TEXTOS MÁS CHICOS
+  (pegar al final de estilos.css, así aplica en TODAS las páginas)
+======================================================================*/
+
+/* 1. Nada puede ser más ancho que la pantalla.
+      "clip" corta lo que sobra sin romper el header fijo (sticky) */
+html{ overflow-x: clip; }
+body{ overflow-x: hidden; overflow-x: clip; }
+img, video, iframe{ max-width: 100%; }
+.fotoYtextoJaz img{ max-width: min(350px, 100%); }
+
+/* 2. Las animaciones que entran desde el costado (fade-left / fade-right)
+      empujaban la página hacia la derecha. En celu entran desde abajo. */
+@media (max-width: 900px){
+  [data-aos="fade-left"]:not(.aos-animate),
+  [data-aos="fade-right"]:not(.aos-animate){
+    transform: translate3d(0, 40px, 0);
+  }
+}
+
+/* 3. Carruseles de Capacitaciones y Colaboraciones del inicio:
+      medían 100vw + el margen, por eso sobraban unos píxeles */
+@media (max-width: 1020px){
+  .mySwiper2{ width: 100%; }
+  .contenedorswiper{ width: 100%; min-width: 0; }
+}
+
+/* 4. "Lo nuevo en Domus": el carrusel de celu usa el mismo margen que la sección */
+@media (max-width: 640px){
+  .loNuevo{ padding-left: var(--lados); padding-right: var(--lados); }
+}
+
+/* 5. Textos más chicos en celular */
+@media (max-width: 640px){
+  body{ font-size: .9375rem; }                 /* 15px */
+  p, li{ font-size: .9375rem; line-height: 1.6; }
+  h1{ font-size: 2rem; }
+  h2{ font-size: 1.5rem; line-height: 1.25; }
+  h3{ font-size: 1.15rem; }
+  h4{ font-size: 1rem; }
+  .links{ font-size: 1rem; }
+  .botonContacto, .form_cta, .form-btn{ font-size: .9375rem; }
+
+  /* Portada del inicio */
+  .InicioHome h1{ font-size: 2.5rem; }
+  .InicioHome h2{ font-size: 1.25rem; }
+
+  /* Tarjetas y textos de las secciones nuevas */
+  .nv-card__titulo, .doc__body h3{ font-size: 1.05rem; }
+  .nv-card__resumen, .doc__body p{ font-size: .9rem; }
+  .dt-cuerpo p{ font-size: 1rem; line-height: 1.7; }
+  .dt-titulo{ font-size: 1.6rem; }
+  .nv-destacada__titulo{ font-size: 1.4rem; }
+
+  /* Promovemos / Misión: un poco menos de relleno para que el texto respire */
+  .promovemos, .mision{ padding: 2rem 1.5rem; border-radius: 20px; }
+  .promovemos ul{ gap: .6rem; }
+  .promovemos ul li{ font-size: .875rem; }
+
+  /* Los campos de formulario quedan en 16px: si son más chicos,
+     el iPhone hace zoom solo al tocarlos y la página queda agrandada */
+  input, select, textarea{ font-size: 16px !important; }
+}
