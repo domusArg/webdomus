@@ -11,16 +11,17 @@
     <link rel="stylesheet" href="./css/bootstrap.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="./css/estilos.css">
+    <link rel="stylesheet" href="./css/domus-nuevo.css">
     <link
     rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
   />
   
-  <link rel="stylesheet" href="../css/hover-min.css">
+  <link rel="stylesheet" href="./css/hover-min.css">
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
   </head>
 
-  <body>
+  <body data-base="./">
     <header class="sticky-top">
           <nav class="navbar navbar-expand-lg">
   <div class="container-fluid d-flex justify-content-between">
@@ -61,29 +62,29 @@
           </div>
         </section>
         
-        <section class="queEs" data-aos="fade-zoom-in"
+        <section class="queEs separadorTop"
      data-aos-easing="ease-in-back">
           <div class="fadeImagenes">
             <!-- Swiper -->
             <div class="swiper mySwiper">
               <div class="swiper-wrapper">
                 <div class="swiper-slide">
-                  <img src="./assets/img/fade1.png" />
+                  <img src="./assets/img/fade1.png" alt="" />
                 </div>
                 <div class="swiper-slide">
-                  <img src="./assets/img/fade2.png" />
+                  <img src="./assets/img/fade2.png" alt="" />
                 </div>
                 <div class="swiper-slide">
-                  <img src="./assets/img/fade3.png" />
+                  <img src="./assets/img/fade3.png" alt="" />
                 </div>
                 <div class="swiper-slide">
-                  <img src="./assets/img/fade4.png" />
+                  <img src="./assets/img/fade4.png" alt="" />
                 </div>
                 <div class="swiper-slide">
-                  <img src="./assets/img/fade5.png" />
+                  <img src="./assets/img/fade5.png" alt="" />
                 </div>
                 <div class="swiper-slide">
-                  <img src="./assets/img/fade6.png" />
+                  <img src="./assets/img/fade6.png" alt="" />
                 </div>
               </div>
             </div>
@@ -129,36 +130,20 @@
           </a>
         </section>
 
-        <!--SECCION DE RESIDENCIA DOMUS-->
-        <section class="separadorLados separadorTop residenciaIndex">
-          <div class="d-flex align-items-center justify-content-center logoresidencia-Index">
-            <img src="./assets/img/residencia/logoresidencia.svg" alt="">
-          </div>
-          <div class="residencia-index-textoyvideo separadorTop">
-            <div class="d-flex flex-column gap-4">
-              <p>La Residencia Domus es mucho más que una formación avanzada en TBL y facilitación clínica; es un espacio vivo de co-aprendizaje para transformar tu práctica profesional. En este encuentro, te invitamos a trascender las intervenciones tradicionales para descubrir cómo diseñar dispositivos grupales basados en la sinergia, el juego y el respeto por la neurodiversidad. Conectá con una red de profesionales apasionados, potencia los grados de libertad de tus pacientes y sé parte de una respuesta real a la crisis del vínculo. ¡Asegura tu lugar!</p>
-              <div class="d-flex flex-column gap-4">
-                <a href="./pages/residencia.html#inscripcionresidencia"><button class="botonContacto">
-                      Quiero inscribirme</button></a>
-                      <a class="links" href="./pages/residencia.html">
-                    Conocer más
-                    <div><img src="./assets/img/flecha.svg" alt="Flecha"></div>
-                  </a>
-              </div>
+          <!--SECCIÓN LO NUEVO EN DOMUS (se completa sola desde js/novedades-data.js)-->
+        <section class="loNuevo separadorLados" aria-labelledby="loNuevoTitulo">
+          <div class="loNuevo__cabecera">
+            <div>
+              <h2 id="loNuevoTitulo">Lo nuevo en Domus</h2>
+              <p>Eventos, capacitaciones y publicaciones recientes</p>
             </div>
-            
-            <video 
-          controls 
-          preload="metadata" 
-          poster="./assets/img/poster-video.jpg" 
-          class="video-player">
-          
-          <source src="./assets/img/residencia/video_residencia.mp4#t=0.001" type="video/mp4">
-          Tu navegador no soporta la reproducción de videos.
-        </video>
+            <a class="links" href="./pages/noticias.html">
+              Ver todas las novedades
+              <div><img src="./assets/img/flecha.svg" alt=""></div>
+            </a>
           </div>
+          <div class="nv-inicio" id="loNuevoGrid"></div>
         </section>
-
 
         <section class="jaz separadorLados separadorTop">
           <h2>Directora</h2>
@@ -200,40 +185,30 @@
           </div>
         </section>
 
-        <section id="leadFormcontenedor" class="cursoIndex separadorTop" data-aos="fade-zoom-in"
+        <section id="leadFormcontenedor" class="cursoIndex supervisionHome separadorTop" data-aos="fade-zoom-in"
      data-aos-easing="ease-in-back" style="margin-top: 10vh;">
-        <div class="separadorLados cursoIndexContenedor">
-          <div class="textoCurso d-flex flex-column gap-3">
-          <h3 class="fw-bold fs-5">Inscripción</h3>
-          <h1 class="fw-bold azul">Supervisión profesional - Terapia Basada en LEGO</h1>
-        </div>
-        <div>
-          <div>
-            <p>Supervisión específica para profesionales que implementan Terapia Basada en Lego.</p>
-        </div>
-        <div>
-<form
-  id="leadForm"
-  action="https://script.google.com/macros/s/AKfycbwyp7fbjlzqdQRkQy6RRcFhw5a6E0zfM9KF8_HoMqZ064fcw4gfiQ-eSLqMTHTtiJst/exec"
-  method="POST"
-  target="hidden_iframe"
-  onsubmit="return leadSubmit();"
->
-  <input
-    type="email"
-    id="leadEmail"
-    name="email"
-    placeholder="tuemail@correo.com"
-    required
-  />
-
-  <button id="leadBtn" type="submit">
-    Enviar
-  </button>
-</form>
-
-<iframe name="hidden_iframe" style="display:none;"></iframe>
-      </section>
+          <div class="separadorLados cursoIndexContenedor">
+            <div class="textoCurso d-flex flex-column gap-3">
+              <h3 class="fw-bold fs-5">Para profesionales que ya aplican TBL</h3>
+              <h2 class="fw-bold">Supervisión profesional en Terapia Basada en LEGO</h2>
+            </div>
+            <div class="d-flex flex-column gap-3">
+              <p>Supervisión específica para profesionales que implementan Terapia Basada en Lego. Dejanos tu correo y te enviamos la información.</p>
+              <form
+                id="leadForm"
+                action="https://script.google.com/macros/s/AKfycbwyp7fbjlzqdQRkQy6RRcFhw5a6E0zfM9KF8_HoMqZ064fcw4gfiQ-eSLqMTHTtiJst/exec"
+                method="POST"
+                target="hidden_iframe"
+                onsubmit="return leadSubmit();"
+              >
+                <label for="leadEmail" class="visually-hidden">Correo electrónico</label>
+                <input type="email" id="leadEmail" name="email" placeholder="tuemail@correo.com" required />
+                <button id="leadBtn" type="submit">Enviar</button>
+              </form>
+              <iframe name="hidden_iframe" title="Envío del formulario" style="display:none;"></iframe>
+            </div>
+          </div>
+        </section>
 
         <section class="capacitacionesHome separadorTop" data-aos="fade-zoom-in"
      data-aos-easing="ease-in-back">
@@ -282,23 +257,44 @@
           </div>
         </section>
 
-        <div class="separadorTop descargaPrincipios">
-          <div class="descargaPrincipiosContenedor separadorLados">
-            <h3><strong>Accede aquí a los principios y reglas de convivencia</strong></h3>
-            <div class="botones">
-                <a href="./principiosConvivencia.png" target="_blank" id="btnPrincipios">
-                  <button class="botonContacto">
-                    Descargar principios
-                  </button>
-                </a>
-                <a href="./reglasConvivencia.png" target="_blank" id="btnReglas">
-                  <button class="botonContacto">
-                    Descargar reglas
-                  </button>
-                </a>
-            </div>
+        <!--SECCIÓN PRINCIPIOS Y REGLAS DE CONVIVENCIA (rediseñada)-->
+        <section class="convivencia" aria-labelledby="convivenciaTitulo">
+          <div class="convivencia__cabecera">
+            <span class="convivencia__eyebrow">Convivencia en Domus</span>
+            <h2 id="convivenciaTitulo">Principios y reglas de convivencia</h2>
+            <p>Los acuerdos que compartimos en cada espacio de Domus. Podés verlos o descargarlos para tenerlos a mano.</p>
           </div>
-        </div>
+
+          <div class="convivencia__grid">
+            <article class="doc">
+              <a class="doc__preview" href="./principiosConvivencia.png" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img src="./principiosConvivencia.png" alt="" loading="lazy">
+              </a>
+              <div class="doc__body">
+                <h3>Principios de convivencia</h3>
+                <p>Los valores que guían cómo nos encontramos en Domus.</p>
+                <div class="doc__acciones">
+                  <a class="botonContacto" href="./principiosConvivencia.png" download="Principios_de_Convivencia.png">Descargar</a>
+                  <a class="links" href="./principiosConvivencia.png" target="_blank" rel="noopener">Ver <span class="visually-hidden">principios (se abre en otra pestaña)</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="doc">
+              <a class="doc__preview" href="./reglasConvivencia.png" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img src="./reglasConvivencia.png" alt="" loading="lazy">
+              </a>
+              <div class="doc__body">
+                <h3>Reglas de convivencia</h3>
+                <p>Los acuerdos para compartir el espacio con respeto.</p>
+                <div class="doc__acciones">
+                  <a class="botonContacto" href="./reglasConvivencia.png" download="Reglas_de_Convivencia.png">Descargar</a>
+                  <a class="links" href="./reglasConvivencia.png" target="_blank" rel="noopener">Ver <span class="visually-hidden">reglas (se abre en otra pestaña)</span></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
 
         <section class="contacto separadorLados" data-aos="fade-zoom-in"
      data-aos-easing="ease-in-back">
@@ -310,7 +306,7 @@
               <div class="textos">
             <div>
             <h3>Ubicación</h3>
-            <p>Vidt esq. Soler</p>
+            <p>Gorriti esq. Uriarte</p>
             <p>Palermo, Ciudad de Buenos Aires</p>
           </div>
           <div>
@@ -325,12 +321,12 @@
             method="POST">
                 <div class="form_container">
                   <div class="d-flex flex-column">
-                    <label for="Nombre">Nombre</label>
-                    <input type="text" class="nombreYmail" placeholder="" name="name" required>
+                    <label for="contactoNombre">Nombre</label>
+                    <input type="text" id="contactoNombre" class="nombreYmail" placeholder="" name="name" autocomplete="name" required>
                   </div>
                   <div class="d-flex flex-column">
-                    <label for="email">Correo electrónico</label>
-                    <input type="email" class="nombreYmail" placeholder="" name="email" required>
+                    <label for="contactoEmail">Correo electrónico</label>
+                    <input type="email" id="contactoEmail" class="nombreYmail" placeholder="" name="email" autocomplete="email" required>
                   </div>
                     <div class="d-flex flex-column">
                       <label for="Motivo_De_Consulta">Motivo de consulta</label>
@@ -342,12 +338,12 @@
                       </select>
                     </div>
                   <div class="d-flex flex-column">
-                    <label for="derivado">Derivado por</label>
-                    <input type="text" class="derivado" placeholder="Nombre de profesional" name="name" required>
+                    <label for="contactoDerivado">Derivado por</label>
+                    <input type="text" id="contactoDerivado" class="derivado" placeholder="Nombre de profesional" name="derivado" required>
                   </div>
                   <div class="d-flex flex-column">
-                    <label for="message">Mensaje</label>
-                    <textarea class="form_input--message" placeholder="" name="message" cols="30" rows="5" required></textarea>
+                    <label for="contactoMensaje">Mensaje</label>
+                    <textarea id="contactoMensaje" class="form_input--message" placeholder="" name="message" cols="30" rows="5" required></textarea>
                   </div>
                     <button type="submit" class="form_cta">
                       Enviar</button>
@@ -462,33 +458,10 @@ document.getElementById("formulario").addEventListener("submit", function(e) {
 });
 </script>
 
-<script>
-  // --- Función reutilizable ---
-  function abrirYDescargar(ruta, nombreDescarga) {
-    // Abrir en nueva pestaña
-    window.open(ruta, '_blank');
 
-    // Crear enlace temporal para descarga
-    const link = document.createElement('a');
-    link.href = ruta;
-    link.download = nombreDescarga;
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-  }
-
-  // --- Evento para el botón de Principios ---
-  document.getElementById("btnPrincipios").addEventListener("click", function(e) {
-    e.preventDefault(); // evita comportamiento por defecto
-    abrirYDescargar("./principiosConvivencia.png", "Principios_de_Convivencia.png");
-  });
-
-  // --- Evento para el botón de Reglas ---
-  document.getElementById("btnReglas").addEventListener("click", function(e) {
-    e.preventDefault();
-    abrirYDescargar("./reglasConvivencia.png", "Reglas_de_Convivencia.png");
-  });
-</script>
+<!-- Novedades: primero los datos, después la lógica -->
+<script src="./js/novedades-data.js"></script>
+<script src="./js/novedades.js"></script>
 
 <script>
 function leadSubmit() {

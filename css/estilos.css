@@ -13,12 +13,12 @@ html{
 }
 body{
     cursor: url(../assets/img/cursor.png), auto;
-    background-color: #FDFBEA !important;
+    background-color: #FAFAF8 !important;
     color: #474747;
     overflow-x: hidden;
 }
 main{
-    background-color: #FDFBEA !important;
+    background-color: #FAFAF8 !important;
 }
 a{
     cursor: pointer;
@@ -54,7 +54,7 @@ p{
 /*------------------------------------------------ HEADER -----------------------------------------------------------------*/
 header{
   padding-left: 10vh; padding-right: 10vh; padding-top: 3vh; padding-bottom: 3vh;
-  background-color: #FDFBEA ;
+  background-color: #FFEE6F ;
 }
 @media (max-width: 800px) {
   header{
@@ -105,7 +105,7 @@ header{
 }
 /*---------------------------------------------FOOTER----------------------------------------------------------*/
 footer{
-  background-color: #D7E7FF;
+  background-color: #FFEE6F;
   padding: 4.5vh;
   text-align: center;
   p{
@@ -2129,3 +2129,24 @@ width: 100%;
     padding-top: 5vh; padding-bottom: 5vh;
   }
 
+
+  /*---------------------- LINKS DE TEXTO: subrayado naranja como el menú ----------------------*/
+.links,
+.dt-migas a,
+.nv-subnav a,
+.contacto a[href^="mailto"],
+main p a:not(.botonContacto){
+  color: #474747;
+  text-decoration: underline #FFB371 solid 4px;
+  text-underline-offset: 5px;
+  text-decoration-skip-ink: none;
+  transition: text-decoration-color .2s;
+}
+.links:hover,
+.dt-migas a:hover,
+.nv-subnav a:hover,
+.contacto a[href^="mailto"]:hover,
+main p a:not(.botonContacto):hover{
+  color: #474747;
+  text-decoration-color: #f09e57;
+}
